@@ -55,3 +55,5 @@ compinit -i
 
 # opencode
 export PATH=/Users/chrishurst/.opencode/bin:$PATH
+# opencode browse
+export PATH='/Users/chrishurst/.local/bin':"$PATH"

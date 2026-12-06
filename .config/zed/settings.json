@@ -133,5 +133,13 @@
 		"biome": true,
 		"catppuccin-icons": true,
 		"tsgo": true
-	}
+  },
+  "context_servers": {
+    "browse": {
+      "command": "/Users/chrishurst/.local/bin/browse",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
 }

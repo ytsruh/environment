@@ -27,6 +27,17 @@
 	],
 	// MCP Servers
 	"mcp": {
-		"servers": {}
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/Users/chrishurst/.local/bin/browse",
+          "mcp"
+        ],
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    }
 	}
 }
