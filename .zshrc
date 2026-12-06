@@ -27,10 +27,7 @@ typeset -g POWERLEVEL9K_INSTANT_PROMPT=quiet
 cowsay "Welcome back, Chris!"
 echo "\n"
 
-# Uninstalled Node warning
-#alias npm='echo "⚠️  You'\''ve uninstalled Node & NPM. Use Bun. ⚠️"'
-#alias nvm='echo "⚠️  You'\''ve uninstalled NVM. Use Bun. ⚠️"'
-# NPM & NVM Settings if needed
+# NPM & NVM Settings
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
@@ -40,11 +37,6 @@ if [[ ":$FPATH:" != *":/Users/chrishurst/.zsh/completions:"* ]]; then export FPA
 
 # Add Docker Desktop for Mac (docker)
 export PATH="$PATH:/Applications/Docker.app/Contents/Resources/bin/"
-
-# bun
-[ -s "/Users/chrishurst/.bun/_bun" ] && source "/Users/chrishurst/.bun/_bun"
-export BUN_INSTALL="$HOME/.bun"
-export PATH="$BUN_INSTALL/bin:$PATH"
 
 # Go
 export GOPATH="$HOME/go"
@@ -57,3 +49,5 @@ compinit -i
 export PATH=/Users/chrishurst/.opencode/bin:$PATH
 # opencode browse
 export PATH='/Users/chrishurst/.local/bin':"$PATH"
+
+. "$HOME/.config/laravel-cli/env.sh"
