@@ -49,5 +49,10 @@ compinit -i
 export PATH=/Users/chrishurst/.opencode/bin:$PATH
 # opencode browse
 export PATH='/Users/chrishurst/.local/bin':"$PATH"
+# Opencode local server shortcut
+# first arguement is password second arguement is port, both have defaults
+ocs() {
+  OPENCODE_SERVER_PASSWORD=${1:-local} opencode serve --hostname 0.0.0.0 --port ${2:-4096}
+}
 
 . "$HOME/.config/laravel-cli/env.sh"
