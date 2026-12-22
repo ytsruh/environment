@@ -7,10 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-	"agent_servers": {
-  "opencode": {
-   "type": "registry"
-  }
+	"disable_ai": true,
+ "agent_servers": {
+  
  },
  "cli_default_open_behavior": "new_window",
  "project_panel": {
@@ -27,7 +26,9 @@
  },
  "icon_theme": "Catppuccin Macchiato",
 	"agent": {
-		"sidebar_side": "right",
+		"threads_sidebar": {
+   "position": "right"
+  },
   "dock": "right",
   "inline_assistant_model": {
 			"provider": "zed.dev",
